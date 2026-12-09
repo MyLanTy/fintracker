@@ -1,0 +1,30 @@
+/* Cores e detalhes próprios do Fintracker */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #111827; color: #f3f4f6; line-height: 1.5; }
+h1, h2, p { margin: 0; }
+.cabecalho { background: #0b1220; border-bottom: 1px solid #334155; }
+.marca { font-size: 1.3rem; color: #f87171; }
+.secundario { color: #b7c3d4; }
+.resumo { background: #361e2a; border: 1px solid #85454f; }
+.total { font-size: 2rem; font-weight: bold; color: #fca5a5; }
+.periodo { color: #fbcaca; font-size: 0.85rem; }
+.painel { background: #1f2937; border: 1px solid #334155; }
+.acao { color: #f3f4f6; border: 1px solid #64748b; padding: 9px 13px; border-radius: 8px; text-decoration: none; font-size: 0.9rem; }
+.principal { background: #b91c1c; border-color: #b91c1c; }
+.acao:hover { background: #374151; }
+a:focus-visible, summary:focus-visible { outline: 2px solid #fca5a5; outline-offset: 3px; }
+table { border-collapse: collapse; }
+th, td { padding: 12px 0; border-bottom: 1px solid #475569; }
+th { color: #b7c3d4; }
+tbody tr:last-child td { border-bottom: 0; }
+.despesa { color: #fca5a5; white-space: nowrap; }
+.categoria { background: #111827; }
+.categoria strong { display: block; margin: 5px 0 10px; }
+.barra { background: #374151; border-radius: 8px; overflow: hidden; }
+.entretenimento { width: 14.3%; background: #f87171; }
+.alimentacao { width: 21.4%; background: #fbbf24; }
+.aluguel { width: 64.3%; background: #60a5fa; }
+summary { cursor: pointer; }
+details p { margin-top: 8px; }
+.rodape { color: #b7c3d4; text-align: center; }

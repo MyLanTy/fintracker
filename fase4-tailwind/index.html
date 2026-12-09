@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintracker - Gastos</title>
+    <link rel="stylesheet" href="tailwind.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen font-sans">
+    <header class="cabecalho">
+        <div class="mx-auto max-w-4xl p-4 flex items-center justify-between gap-4">
+            <strong class="marca">Fintracker</strong>
+            <span class="text-sm">Controle financeiro</span>
+        </div>
+    </header>
+    <main class="mx-auto max-w-4xl p-4 sm:p-8">
+        <h1 class="text-2xl font-bold">Meus gastos</h1>
+        <p class="secundario">Acompanhe para onde seu dinheiro está indo.</p>
+        <section class="resumo rounded-xl p-5 mt-6" aria-labelledby="titulo-resumo">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                <div>
+                    <h2 id="titulo-resumo" class="text-sm">Total do mês</h2>
+                    <p class="total">R$ 2.800,00</p>
+                </div>
+                <span class="periodo">Dezembro / 2026</span>
+            </div>
+        </section>
+        <nav class="flex flex-wrap gap-4 mt-6" aria-label="Ações da página">
+            <a class="acao principal" href="#lancamentos">Ver gastos</a>
+            <a class="acao" href="#grafico">Gráfico mensal</a>
+            <a class="acao" href="#informacoes">Mais informações</a>
+        </nav>
+        <section id="lancamentos" class="painel rounded-xl p-5 mt-6">
+            <h2 class="font-bold mb-4">Gastos por categoria</h2>
+            <table class="w-full text-sm">
+                <thead><tr><th scope="col" class="text-left">Categoria</th><th scope="col" class="text-right">Valor</th></tr></thead>
+                <tbody>
+                    <tr><td>Entretenimento</td><td class="text-right despesa">- R$ 400,00</td></tr>
+                    <tr><td>Alimentação</td><td class="text-right despesa">- R$ 600,00</td></tr>
+                    <tr><td>Aluguel</td><td class="text-right despesa">- R$ 1.800,00</td></tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="grafico" class="painel rounded-xl p-5 mt-6">
+            <h2 class="font-bold mb-4">Gráfico mensal</h2>
+            <div class="grid gap-4 sm:grid-cols-3">
+                <div class="categoria rounded-xl p-4">
+                    <p class="text-sm">Entretenimento</p><strong>14,3%</strong>
+                    <div class="barra"><div class="entretenimento h-2 rounded-full"></div></div>
+                </div>
+                <div class="categoria rounded-xl p-4">
+                    <p class="text-sm">Alimentação</p><strong>21,4%</strong>
+                    <div class="barra"><div class="alimentacao h-2 rounded-full"></div></div>
+                </div>
+                <div class="categoria rounded-xl p-4">
+                    <p class="text-sm">Aluguel</p><strong>64,3%</strong>
+                    <div class="barra"><div class="aluguel h-2 rounded-full"></div></div>
+                </div>
+            </div>
+            <p class="secundario text-sm mt-6">O aluguel representa a maior parte das despesas do mês.</p>
+        </section>
+        <details id="informacoes" class="painel rounded-xl p-5 mt-6" open>
+            <summary class="font-bold">Mais informações</summary>
+            <p class="secundario text-sm">Esta tela apresenta dados fictícios do protótipo. O cadastro e a edição de gastos serão implementados em outra etapa.</p>
+        </details>
+    </main>
+    <footer class="rodape p-4 text-sm">Fintracker | Projeto acadêmico de Fintech</footer>
+</body>
+</html>
